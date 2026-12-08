@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aidiel Far (@aidielfar) - Streamer & Gamer homepage">
+  <title>Aidiel Far (@aidielfar) - Streamer &amp; Gamer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 3. Side Navigation linking to homepage sections -->
+  <nav class="sidenav" aria-label="Main navigation">
+    <div class="brand-tag">@aidielfar</div>
+    <a href="#top">Home</a>
+    <a href="#gallery">Clips &amp; Setup</a>
+    <a href="#profile">Streamer &amp; Goal</a>
+    <a href="#faq">Stream FAQ</a>
+    <a href="#register">Squad Sign Up</a>
+  </nav>
+
+  <div class="page-wrap">
+
+    <!-- 1. Transparent Image Text -->
+    <header id="top" class="hero-box">
+      <div class="hero-text">
+        <span class="badge">LIVE GAMEPLAY &bull; RANKED GRINDS &bull; VIEWER LOBBIES</span>
+        <h1>A1-Deal(@aidielfar)</h1>
+        <p>Streamer &amp; Gamer — live gameplay, ranked grinds, and community sessions.</p>
+      </div>
+    </header>
+
+    <!-- 4. Automatic Slideshow -->
+    <section id="gallery" class="box">
+      <h2>Highlights &amp; Setup</h2>
+      <div class="slideshow" id="slideshow">
+        <div class="my-slide">
+          <img src="images/slide-1.jpg" alt="Gameplay highlight slide 1">
+          <div class="slide-caption">Ranked Clutch Moments &amp; Live Clips</div>
+        </div>
+        <div class="my-slide">
+          <img src="images/slide-2.0.jpg" alt="Gaming desk setup slide 2">
+          <div class="slide-caption">Main Desk Setup, Mic &amp; Peripherals</div>
+        </div>
+        <div class="my-slide">
+          <img src="images/slide-3.jpg" alt="Community co-op session slide 3">
+          <div class="slide-caption">Late-Night Viewer Matches &amp; Co-Op Runs</div>
+        </div>
+
+        <button type="button" class="slide-arrow prev" id="slide-prev" aria-label="Previous slide">&#10094;</button>
+        <button type="button" class="slide-arrow next" id="slide-next" aria-label="Next slide">&#10095;</button>
+
+        <div class="slide-dots" id="slide-dots"></div>
+      </div>
+      <p class="slide-hint">Hover the slideshow to pause it.</p>
+    </section>
+
+    <!-- 5. Profile Card & 6. Progress Bar -->
+    <div id="profile" class="two-col">
+      <section class="box center-text">
+        <div class="avatar-ring">
+          <img src="images/avatar.jpg" alt="Aidiel Far profile picture" class="profile-pic">
+        </div>
+        <h3>A1-Deal</h3>
+        <p class="small-role">Streamer / Gamer &bull; @aidielfar</p>
+        <p class="desc">Playing competitive shooters, story games, and hanging out with viewers on stream.</p>
+        <div class="socials">
+          <a href="https://www.tiktok.com/@aidielfar" target="_blank" rel="noopener noreferrer">TikTok (@aidielfar)</a>
+          <a href="#gallery">Highlights</a>
+          <a href="#register">Join Squad</a>
+        </div>
+      </section>
+
+      <section class="box">
+        <h3>Stream Goal Progress</h3>
+        <p>Current milestone completion: <span id="percent-text">0%</span></p>
+        <div class="bar-outer" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="goal-bar">
+          <div id="bar-inner" class="bar-inner"></div>
+        </div>
+        <button type="button" id="add-stamp-btn" class="btn">Update Goal (+20%)</button>
+      </section>
+    </div>
+
+    <!-- 7. Collapsible Section -->
+    <section id="faq" class="box">
+      <h2>Stream FAQ</h2>
+
+      <button type="button" class="accordion-btn" aria-expanded="false">
+        When do you usually go live?
+        <span class="acc-icon" aria-hidden="true">+</span>
+      </button>
+      <div class="accordion-panel">
+        <p>Usually evenings and nights after class/work, with longer weekend sessions when possible.</p>
+      </div>
+
+      <button type="button" class="accordion-btn" aria-expanded="false">
+        Can followers join custom or co-op games?
+        <span class="acc-icon" aria-hidden="true">+</span>
+      </button>
+      <div class="accordion-panel">
+        <p>Yes! Whenever I host viewer lobbies on stream, I drop the room code or invite info live.</p>
+      </div>
+
+      <button type="button" class="accordion-btn" aria-expanded="false">
+        What games do you stream the most?
+        <span class="acc-icon" aria-hidden="true">+</span>
+      </button>
+      <div class="accordion-panel">
+        <p>Mostly competitive shooters right now, plus story games and cozy co-op nights with the squad.</p>
+      </div>
+    </section>
+
+    <!-- 2. Form on Image -->
+    <section id="register" class="form-banner">
+      <form id="signup-form" class="signup-card" novalidate>
+        <h2>Join the @aidielfar Squad</h2>
+
+        <label for="user-name">Gamer Tag / Name</label>
+        <input type="text" id="user-name" placeholder="Your name or IGN" required>
+
+        <label for="user-email">Email</label>
+        <input type="email" id="user-email" placeholder="you@example.com" required>
+
+        <label for="user-pass">Password</label>
+        <input type="password" id="user-pass" placeholder="Create a password (min. 6 characters)" minlength="6" required>
+
+        <button type="submit" class="btn full-btn">Sign Up</button>
+        <p id="status-msg" class="status-msg" role="status"></p>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 Aidiel Far (@aidielfar) &bull; Built for CSF3133 Lab Exercise 7</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

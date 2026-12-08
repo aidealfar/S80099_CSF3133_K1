@@ -1,0 +1,512 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #f8fafc;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(168, 85, 247, 0.22), transparent 35%),
+    radial-gradient(circle at 20% 80%, rgba(6, 182, 212, 0.18), transparent 40%),
+    linear-gradient(135deg, #090d16 0%, #111827 55%, #19132b 100%);
+  min-height: 100vh;
+}
+
+/* 3. Side Navigation with subtle gradient */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 190px;
+  height: 100%;
+  background: linear-gradient(180deg, #15192b 0%, #0d101d 100%);
+  border-right: 1px solid rgba(168, 85, 247, 0.3);
+  padding-top: 20px;
+  z-index: 50;
+}
+
+.brand-tag {
+  font-weight: bold;
+  font-size: 16px;
+  padding: 0 18px 16px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: linear-gradient(90deg, #22d3ee, #c084fc, #f472b6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.sidenav a {
+  display: block;
+  color: #e2e8f0;
+  text-decoration: none;
+  padding: 12px 18px;
+  font-size: 15px;
+  transition: all 0.25s ease;
+}
+
+.sidenav a:hover {
+  background: linear-gradient(90deg, rgba(34, 211, 238, 0.2), rgba(192, 132, 252, 0.12));
+  color: #22d3ee;
+  padding-left: 22px;
+}
+
+/* Main content shifted beside fixed sidenav */
+.page-wrap {
+  margin-left: 190px;
+  padding: 20px;
+}
+
+/* 1. Transparent Image Text */
+.hero-box {
+  background-image: url("images/hero-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-color: #1e1b4b;
+  min-height: 330px;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 22px;
+  border: 1px solid rgba(192, 132, 252, 0.35);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+
+.hero-text {
+  min-height: 330px;
+  background: linear-gradient(120deg, rgba(15, 23, 42, 0.72), rgba(88, 28, 135, 0.52), rgba(8, 145, 178, 0.52));
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 26px;
+}
+
+.badge {
+  font-size: 12px;
+  letter-spacing: 1.2px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(34, 211, 238, 0.6);
+  color: #67e8f9;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  margin-bottom: 8px;
+  background: linear-gradient(90deg, #ffffff, #67e8f9, #f0abfc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-text p {
+  font-size: 16px;
+  color: #f1f5f9;
+  max-width: 560px;
+}
+
+/* Gradient-bordered card sections */
+.box {
+  background: linear-gradient(160deg, rgba(24, 30, 48, 0.94), rgba(17, 22, 37, 0.96));
+  padding: 22px;
+  border-radius: 14px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+}
+
+.box h2,
+.box h3 {
+  margin-bottom: 12px;
+  background: linear-gradient(90deg, #22d3ee, #c084fc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* 4. Automatic Slideshow */
+.slideshow {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(34, 211, 238, 0.25);
+}
+
+.my-slide {
+  display: none;
+}
+
+.my-slide.active-slide {
+  display: block;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.my-slide img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  display: block;
+}
+
+.slide-caption {
+  background: linear-gradient(90deg, rgba(15, 23, 42, 0.95), rgba(59, 7, 100, 0.85));
+  color: #f8fafc;
+  padding: 11px 15px;
+  font-size: 14px;
+}
+
+.slide-hint {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* Slideshow arrows */
+.slide-arrow {
+  position: absolute;
+  top: 42%;
+  transform: translateY(-50%);
+  background: rgba(15, 23, 42, 0.65);
+  color: #ffffff;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.slide-arrow:hover {
+  background: linear-gradient(90deg, #06b6d4, #a855f7);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.slide-arrow.prev { left: 10px; }
+.slide-arrow.next { right: 10px; }
+
+/* Slideshow dots */
+.slide-dots {
+  position: absolute;
+  bottom: 56px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.slide-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.4);
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.slide-dot:hover {
+  transform: scale(1.2);
+}
+
+.slide-dot.active-dot {
+  background: linear-gradient(90deg, #22d3ee, #c084fc);
+}
+
+/* Two-column layout for Profile Card and Progress Bar */
+.two-col {
+  display: flex;
+  gap: 22px;
+  margin-bottom: 22px;
+}
+
+.two-col .box {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+/* 5. Profile Card */
+.center-text {
+  text-align: center;
+}
+
+.avatar-ring {
+  width: 106px;
+  height: 106px;
+  margin: 0 auto 12px;
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #22d3ee, #c084fc, #f472b6);
+}
+
+.profile-pic {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  background-color: #0f172a;
+}
+
+.small-role {
+  color: #67e8f9;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.desc {
+  color: #cbd5e1;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.socials a {
+  display: inline-block;
+  margin: 0 5px 6px;
+  padding: 6px 13px;
+  font-size: 13px;
+  text-decoration: none;
+  color: #f8fafc;
+  border: 1px solid rgba(192, 132, 252, 0.6);
+  border-radius: 6px;
+  transition: all 0.25s ease;
+}
+
+.socials a:hover {
+  background: linear-gradient(90deg, #06b6d4, #a855f7);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+/* 6. Progress Bar */
+.bar-outer {
+  width: 100%;
+  height: 24px;
+  background-color: #0b0f19;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 12px 0 16px;
+}
+
+.bar-inner {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #06b6d4, #a855f7, #ec4899);
+  border-radius: 999px;
+  transition: width 0.45s ease;
+}
+
+/* 7. Collapsible Section */
+.accordion-btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  background: linear-gradient(90deg, #1e293b, #2e1065);
+  color: #ffffff;
+  border: 1px solid rgba(192, 132, 252, 0.35);
+  padding: 12px 15px;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-top: 8px;
+  transition: all 0.25s ease;
+}
+
+.accordion-btn:hover,
+.accordion-btn.open-btn {
+  background: linear-gradient(90deg, #06b6d4, #9333ea);
+  border-color: transparent;
+}
+
+.acc-icon {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.accordion-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+  background-color: rgba(11, 15, 25, 0.85);
+  color: #e2e8f0;
+  border-radius: 0 0 8px 8px;
+  border-left: 1px solid rgba(148, 163, 184, 0.15);
+  border-right: 1px solid rgba(148, 163, 184, 0.15);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+  font-size: 14px;
+}
+
+.accordion-panel p {
+  padding: 13px 15px;
+}
+
+/* 2. Form on Image */
+.form-banner {
+  background-image: url("images/form-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-color: #1e1b4b;
+  min-height: 440px;
+  border-radius: 14px;
+  padding: 24px;
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-card {
+  width: 100%;
+  max-width: 400px;
+  background: linear-gradient(160deg, rgba(15, 23, 42, 0.92), rgba(30, 27, 75, 0.92));
+  color: #f8fafc;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid rgba(192, 132, 252, 0.45);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+}
+
+.signup-card h2 {
+  background: linear-gradient(90deg, #22d3ee, #f472b6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.signup-card label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #e2e8f0;
+}
+
+.signup-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 13px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background-color: rgba(9, 13, 22, 0.85);
+  color: #ffffff;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.signup-card input:focus {
+  outline: none;
+  border-color: #22d3ee;
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.2);
+}
+
+.btn {
+  background: linear-gradient(90deg, #06b6d4, #a855f7);
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}
+
+.full-btn {
+  width: 100%;
+  padding: 11px;
+  font-size: 15px;
+}
+
+.status-msg {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #67e8f9;
+  text-align: center;
+  min-height: 20px;
+}
+
+.status-msg.error {
+  color: #fca5a5;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  font-size: 13px;
+  color: #94a3b8;
+  padding: 12px 0 4px;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .sidenav {
+    position: static;
+    width: 100%;
+    height: auto;
+    padding-top: 12px;
+    padding-bottom: 8px;
+    border-right: none;
+    border-bottom: 1px solid rgba(168, 85, 247, 0.3);
+  }
+
+  .brand-tag {
+    padding-bottom: 10px;
+    margin-bottom: 4px;
+  }
+
+  .sidenav a {
+    display: inline-block;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .page-wrap {
+    margin-left: 0;
+    padding: 14px;
+  }
+
+  .two-col {
+    flex-direction: column;
+  }
+
+  .two-col .box {
+    margin-bottom: 22px;
+  }
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .slide-dots {
+    bottom: 60px;
+  }
+}
