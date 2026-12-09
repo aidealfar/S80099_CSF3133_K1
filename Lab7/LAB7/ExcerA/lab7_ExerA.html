@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExcerA.css">
+</head>
+<body>
+      <!-- Fixed vertical side navigation -->
+    <nav class="sidenav" aria-label="Section navigation">
+        <a href="#top-banner">Banner &amp; Gallery</a>
+        <a href="#registration-section">Registration</a>
+        <a href="#faq-section">FAQ</a>
+    </nav>
+
+    <div class="main-content">
+        <!-- Banner and slideshow section -->
+        <section id="top-banner">
+            <div class="banner">
+                <img src="images/banner.jpg" alt="Students cleaning the beach">
+                <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+            </div>
+
+            <div class="slideshow-container">
+                <div class="slide"><img src="images/photo1.jpg" alt="Beach clean-up"></div>
+                <div class="slide"><img src="images/photo2.jpg" alt="Tree planting"></div>
+                <div class="slide"><img src="images/photo3.jpg" alt="Recycling booth"></div>
+            </div>
+        </section>
+
+        <!-- Volunteer registration progress section -->
+        <section id="registration-section">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"><span id="progress-text">0%</span></div>
+            </div>
+            <p id="status-message" aria-live="polite"></p>
+            <button id="join" type="button">Join as Volunteer</button>
+            <button id="reset" type="button">Reset</button>
+        </section>
+
+        <!-- Frequently asked questions section -->
+        <section id="faq-section">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <button class="collapsible" type="button">Who can join?</button>
+                <div class="content"><p>All UMT students are welcome.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="collapsible" type="button">What should I bring to the event?</button>
+                <div class="content"><p>Please bring a reusable water bottle, sun protection, and comfortable outdoor attire.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="collapsible" type="button">Will volunteers receive e-certificates or hours?</button>
+                <div class="content"><p>Yes, registered participants who complete the session receive volunteer hours and a digital certificate.</p></div>
+            </div>
+        </section>
+    </div>
+
+    <script src="lab7_ExcerA.js"></script>
+</body>
+</html>
+
+  <!--Error List
+        Error 1 (Line 10 in original): .banner used position: static, so .banner-text (position: absolute) did not anchor to the banner container.
+        Error 2 (Line 50 in original): getElementsByClassName("slides") used the wrong class name instead of "slide".
+        Error 3 (Line 56 in original): slides[slideIndex] used an off-by-one index and could exceed array bounds; should be slides[slideIndex - 1].
+        Error 4 (Line 57 in original): setTimeout(showSlides(), 3000) invoked showSlides immediately and caused infinite recursion instead of passing showSlides.
+        Error 5 (Line 63 in original): getElementById("Join") used uppercase "J" instead of "join".
+        Error 6 (Line 64 in original): progress <= 100 allowed progress to increment to 110 instead of stopping at 100 with progress < 100.
+        Error 7 (Line 66 in original): bar.style.width = progress omitted the "%" unit required by CSS.
+        Error 8 (Line 71 in original): document.querySelector("collapsible") missed the leading "." for class ".collapsible".
+        Error 9 (Line 74 in original): if (panel.style.display = "block") used assignment (=) instead of comparison (===) and failed to toggle from initial empty inline style.
+    -->
