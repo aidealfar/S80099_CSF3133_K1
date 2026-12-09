@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <link rel="stylesheet" href="lab7_ExcerB.css">
+</head>
+<body>
+
+<!--Side navigation (fixed on the left)-->
+    <nav class="sidenav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main content -->
+    <div class="main">
+
+        <!-- Banner with semi-transparent overlay text -->
+        <header class="banner">
+            <img src="images/gymbanner.jpg" alt="KampusFit gym banner">
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Train hard, stay healthy, make friends.</p>
+            </div>
+        </header>
+
+        <!-- About section -->
+        <section id="about">
+            <h2>About the Club</h2>
+            <p>KampusFit is the official fitness club of the campus. We run weekly
+               workouts, friendly competitions and healthy-living workshops for all
+               students, from complete beginners to experienced athletes.</p>
+        </section>
+
+        <!-- Profile card for the coach -->
+        <section id="coach">
+            <h2>Meet the Coach</h2>
+            <div class="card">
+                <img class="profile-img" src="images/coach.jpg" alt="Coach Ali">
+                <h3>Coach Ali Rahman</h3>
+                <p class="title">Head Fitness Coach</p>
+                <p>Former national athlete with 10 years of coaching experience.
+                   Specialises in strength training and student fitness programmes.</p>
+                <div class="socials">
+                    <a href="https://facebook.com" target="_blank">Facebook</a>
+                    <a href="https://instagram.com" target="_blank">Instagram</a>
+                    <a href="https://x.com" target="_blank">X (Twitter)</a>
+                </div>
+                <button class="contact-btn">Contact</button>
+            </div>
+        </section>
+
+        <!-- Progress bar above the form -->
+        <section id="join">
+            <h2>Join KampusFit</h2>
+
+            <p>Form completion:</p>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+            <p id="progressText">0%</p>
+            <p id="readyMsg" class="hidden">Ready to submit!</p>
+
+            <!-- Sign-up form placed on a background image -->
+            <div class="form-background">
+                <form id="signupForm">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">-- Choose an activity --</option>
+                        <option value="gym">Gym Training</option>
+                        <option value="futsal">Futsal</option>
+                        <option value="badminton">Badminton</option>
+                        <option value="running">Running Club</option>
+                    </select>
+
+                    <button type="submit">Sign Up</button>
+                </form>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="lab7_ExcerB.js"></script>
+</body>
+</html>
