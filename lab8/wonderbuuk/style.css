@@ -1,0 +1,158 @@
+:root {
+  --ft-navy: #0b192c;
+  --ft-navy-light: #13294b;
+  --ft-card: #12243d;
+  --ft-cyan: #38bdf8;
+  --ft-cyan-hover: #0ea5e9;
+  --ft-accent: #0284c7;
+  --ft-border-subtle: rgba(148, 163, 184, 0.22);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #1e293b;
+}
+
+/* Brand Color Helpers */
+.bg-ft-navy {
+  background-color: var(--ft-navy) !important;
+}
+
+.bg-ft-card {
+  background-color: var(--ft-card) !important;
+}
+
+.text-ft-navy {
+  color: var(--ft-navy) !important;
+}
+
+.text-ft-cyan {
+  color: var(--ft-cyan) !important;
+}
+
+.text-ft-accent {
+  color: var(--ft-accent) !important;
+}
+
+.bg-ft-cyan {
+  background-color: var(--ft-cyan) !important;
+}
+
+.bg-ft-cyan-subtle {
+  background-color: rgba(56, 189, 248, 0.14) !important;
+}
+
+.border-ft-subtle {
+  border-color: var(--ft-border-subtle) !important;
+}
+
+.letter-spacing {
+  letter-spacing: 0.08em;
+}
+
+/* Custom Buttons */
+.btn-ft-cyan {
+  background-color: var(--ft-cyan);
+  border-color: var(--ft-cyan);
+  color: var(--ft-navy);
+}
+
+.btn-ft-cyan:hover,
+.btn-ft-cyan:focus {
+  background-color: var(--ft-cyan-hover);
+  border-color: var(--ft-cyan-hover);
+  color: #ffffff;
+}
+
+.btn-ft-navy {
+  background-color: var(--ft-navy);
+  border-color: var(--ft-navy);
+  color: #ffffff;
+}
+
+.btn-ft-navy:hover,
+.btn-ft-navy:focus {
+  background-color: var(--ft-navy-light);
+  border-color: var(--ft-navy-light);
+  color: #ffffff;
+}
+
+/* Hero Section */
+.hero-section {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(56, 189, 248, 0.18), transparent 45%),
+    radial-gradient(circle at 15% 85%, rgba(2, 132, 199, 0.16), transparent 40%),
+    linear-gradient(160deg, var(--ft-navy) 0%, #0f233e 60%, #091322 100%);
+}
+
+.icon-box {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* About Step Badges */
+.step-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: rgba(2, 132, 199, 0.12);
+  color: var(--ft-accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 0.85rem;
+}
+
+/* Service Cards */
+.service-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(11, 25, 44, 0.08);
+  border-color: rgba(56, 189, 248, 0.6) !important;
+}
+
+.service-icon {
+  width: 48px;
+  height: 48px;
+  background-color: rgba(2, 132, 199, 0.1);
+  color: var(--ft-accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Contact Icons */
+.contact-icon {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(2, 132, 199, 0.12);
+  color: var(--ft-accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1.1rem;
+}
+
+/* Footer Link Hover */
+.hover-cyan:hover {
+  color: var(--ft-cyan) !important;
+  opacity: 1 !important;
+}
+
+/* Responsive Tweak for Sticky Navbar Offset */
+section[id],
+header[id] {
+  scroll-margin-top: 72px;
+}
