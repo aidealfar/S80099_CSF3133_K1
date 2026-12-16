@@ -1,0 +1,96 @@
+/* Theme variables and fonts */
+:root {
+  --bs-primary: #6D28D9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: "Inter", Arial, sans-serif;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Navbar and active link */
+.top-bar {
+  background-color: #6528D3;
+}
+
+.navbar-brand {
+  font-size: 1.35rem;
+  text-align: center;
+}
+
+.navbar-brand img {
+  object-fit: cover;
+}
+
+.nav-link.active {
+  color: #FFFFFF;
+  border-bottom: 3px solid #FBBF24;
+  padding-bottom: 4px;
+}
+
+/* Hero banner */
+.hero-box {
+  background-image: linear-gradient(95deg, #4C1D95 0%, #6D28D9 55%, #7C3AED 100%);
+  background-size: cover;
+}
+
+.laptop-box {
+  background-color: #1A1636;
+}
+
+.heading-line {
+  display: inline-block;
+  padding-bottom: 4px;
+  border-bottom: 3px solid #F59E0B;
+}
+
+/* Product cards */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card:hover {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.card-pic {
+  height: 165px;
+}
+
+.pic1 {
+  background: linear-gradient(120deg, #C4B5FD, #7C3AED);
+}
+
+.pic2 {
+  background: linear-gradient(120deg, #F59E0B, #7E22CE);
+}
+
+.pic3 {
+  background: linear-gradient(120deg, #93C5FD, #1E1B4B);
+}
+
+.price-text {
+  color: #5B21B6;
+}
+
+/* Footer */
+footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+/* Errors in CSS*/
+
+/* Error 12 (css/theme.css, Line 1): root -> :root 
+   Error 13 (css/theme.css, Line 2): missing semicolon after #FF5722 
+   Error 14 (css/theme.css, Line 7): centre -> center 
+   Error 15 (css/theme.css, Line 10): missing semicolon after margin-bottom: 20px 
+   Error 16 (css/theme.css, Line 13): :hovered -> :hover */
