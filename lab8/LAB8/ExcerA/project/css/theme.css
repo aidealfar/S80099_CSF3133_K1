@@ -1,0 +1,94 @@
+:root {
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: "Poppins", sans-serif;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: "Playfair Display", serif;
+}
+
+.my-dark {
+  background-color: #0B3C49;
+}
+
+.navbar-nav .nav-link.active {
+  color: #F2B544;
+  border-bottom: 2px solid #F2B544;
+}
+
+.sand-bg {
+  background-color: #FDF6E7;
+}
+
+.hero-box {
+  height: 420px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.slide1 {
+  background-image: linear-gradient(rgba(11, 60, 73, 0.7), rgba(14, 116, 144, 0.7));
+}
+
+.slide2 {
+  background-image: linear-gradient(rgba(11, 60, 73, 0.7), rgba(34, 51, 59, 0.7));
+}
+
+.slide3 {
+  background-image: linear-gradient(rgba(14, 116, 144, 0.7), rgba(11, 60, 73, 0.7));
+}
+
+.hero-box h1, .hero-box h2, .hero-box p {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.card-top {
+  height: 160px;
+  background-size: cover;
+}
+
+.top1 {
+  background-image: linear-gradient(120deg, #68B0AB, #0E7490);
+}
+
+.top2 {
+  background-image: linear-gradient(120deg, #F2B544, #0E7490);
+}
+
+.top3 {
+  background-image: linear-gradient(120deg, #A8DADC, #0B3C49);
+}
+
+.btn-accent {
+  background-color: #F2B544;
+  border-color: #F2B544;
+  color: #22333B;
+  font-weight: 600;
+}
+
+.btn-accent:hover {
+  background-color: #e0a332;
+  border-color: #e0a332;
+  color: #22333B;
+}
+
+.brand-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #F2B544;
+}
+
+.logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
